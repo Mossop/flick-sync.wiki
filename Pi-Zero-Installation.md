@@ -108,6 +108,19 @@ ExecReload=kill -HUP $MAINPID
 WantedBy=multi-user.target
 ```
 
+Whenever the network changes you need to tell the service to restart the DLNA system:
+
+```
+# /etc/NetworkManager/dispatcher.d/10-flick-sync
+#! /bin/sh
+
+case "$2" in
+  up|down|dhcp4-change|dhcp6-change|connectivity-change)
+    systemctl is-active --quiet flick-sync.service && systemctl reload flick-sync.service
+    ;;
+esac
+```
+
 # SSL support
 
 You need to install lego and generate an initial certificate and then put the lego configuration in `/etc/default/lego`.
