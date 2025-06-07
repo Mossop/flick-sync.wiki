@@ -53,6 +53,16 @@ method=manual
 never-default=true
 ```
 
+And enable dnsmasq on the ad-hoc network:
+```
+# /etc/dnsmasq.conf
+
+listen-address=10.10.80.254
+no-resolv
+
+dhcp-range=192.168.1.50,192.168.1.150,10m
+```
+
 # Service
 
 I you're using an external disk you will want to attempt to automatically mount it:
