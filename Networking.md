@@ -1,4 +1,4 @@
-The recommended way to set up networking on a Raspberry Pi is to use hostapd to provide the Wifi access point and systemd-networkd to manage the network interfaces. This guide assumes you have used the recommended way to [setup flick-sync as a systemd service](Systemd-Service).
+The recommended way to set up networking on a Raspberry Pi is to use hostapd to provide the Wifi access point and systemd-networkd to manage the network interfaces. This guide assumes you have used the recommended way to [setup flick-sync as a systemd service](https://github.com/Mossop/flick-sync/wiki/Systemd-Service).
 
 ## Basic Network
 
