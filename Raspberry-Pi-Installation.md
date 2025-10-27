@@ -1,1 +1,0 @@
-The flick-sync server is built to be deployed on a Raspberry Pi or similar small device and powered from a USB power bank.
