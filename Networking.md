@@ -4,7 +4,7 @@ The recommended way to set up networking on a Raspberry Pi is to use hostapd to 
 
 Create the following files:
 
-* `/etc/hostapd/hostapd.conf`
+* `/etc/hostapd/hostapd.conf` (adjust the channel etc. to meet your needs)
 ```
 interface=wlan0
 driver=nl80211
